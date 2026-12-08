@@ -1,0 +1,207 @@
+about:
+  description: "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features"
+  license: NOASSERTION
+  homepage: https://curl.se/
+  head: 4e05969
+  archived: false
+  latestVersion: "curl-8_23_0"
+  latestRelease: "curl-8_23_0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-08T12:35:28Z
+timeline:
+  created: 2010-03-18
+  lastCommit: 2026-12-08
+  lastVersion: 2026-10-14
+  lastRelease: 2026-10-14
+  lastPrerelease: 
+popularity:
+  star: 43855
+  watcher: 777
+  fork: 7585
+  release: 99
+  contributor: 1327
+  pullRequest: 17326
+  issue: 5794
+language:
+  C: 9147593
+  Perl: 931091
+  Python: 722269
+  M4: 502193
+  CMake: 311813
+  DIGITAL Command Language: 235551
+  Shell: 153028
+  Makefile: 113650
+  Batchfile: 12669
+  Roff: 4992
+  Dockerfile: 1712
+  C++: 1579
+  Emacs Lisp: 1348
+totalBytes: 12139488
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 0
+    mergedPR: 0
+    openPR: 48
+    closedIssue: 96
+    openIssue: 8
+    commit: 268
+  last60d:
+    since: 2026-10-09
+    release: 1
+    mergedPR: 4
+    openPR: 59
+    closedIssue: 175
+    openIssue: 16
+    commit: 605
+  last90d:
+    since: 2026-09-09
+    release: 1
+    mergedPR: 10
+    openPR: 64
+    closedIssue: 212
+    openIssue: 16
+    commit: 936
+  last180d:
+    since: 2026-06-11
+    release: 3
+    mergedPR: 14
+    openPR: 67
+    closedIssue: 294
+    openIssue: 20
+    commit: 1648
+  last360d:
+    since: 2025-12-13
+    release: 6
+    mergedPR: 22
+    openPR: 68
+    closedIssue: 490
+    openIssue: 20
+    commit: 3295
+  last720d:
+    since: 2024-12-18
+    release: 14
+    mergedPR: 35
+    openPR: 68
+    closedIssue: 961
+    openIssue: 20
+    commit: 6864
+total:
+  release: 99
+  mergedPR: 222
+  openPR: 68
+  closedIssue: 5774
+  openIssue: 20
+  commit: 40728
+---
+path: /home/runner/.x-repo/github.com/curl/curl
+collectedAt: 2026-12-08T12:35:52Z
+loc:
+  C:
+    code: 201091
+    comments: 43742
+    blanks: 29612
+    files: 830
+  Perl:
+    code: 19572
+    comments: 4879
+    blanks: 2767
+    files: 73
+  CHeader:
+    code: 16303
+    comments: 11579
+    blanks: 3771
+    files: 258
+  Python:
+    code: 13697
+    comments: 2110
+    blanks: 1622
+    files: 56
+  M4:
+    code: 8174
+    comments: 2503
+    blanks: 1077
+    files: 22
+  CMake:
+    code: 6045
+    comments: 1768
+    blanks: 682
+    files: 48
+  VisualStudioProject:
+    code: 4371
+    comments: 0
+    blanks: 0
+    files: 2
+  Autoconf:
+    code: 4051
+    comments: 372
+    blanks: 293
+    files: 8
+  Automake:
+    code: 3367
+    comments: 645
+    blanks: 306
+    files: 22
+  Sh:
+    code: 2421
+    comments: 1057
+    blanks: 503
+    files: 26
+  Bitbake:
+    code: 2047
+    comments: 339
+    blanks: 58
+    files: 13
+  VisualStudioSolution:
+    code: 569
+    comments: 0
+    blanks: 0
+    files: 3
+  Batch:
+    code: 344
+    comments: 0
+    blanks: 48
+    files: 2
+  Cpp:
+    code: 196
+    comments: 97
+    blanks: 49
+    files: 2
+  Yaml:
+    code: 185
+    comments: 44
+    blanks: 27
+    files: 1
+  ModuleDef:
+    code: 101
+    comments: 0
+    blanks: 0
+    files: 1
+  Toml:
+    code: 30
+    comments: 8
+    blanks: 3
+    files: 1
+  Dockerfile:
+    code: 10
+    comments: 24
+    blanks: 7
+    files: 1
+  Markdown:
+    code: 0
+    comments: 61954
+    blanks: 21661
+    files: 928
+  Text:
+    code: 0
+    comments: 696
+    blanks: 161
+    files: 12
+total:
+  code: 282837
+  comments: 131829
+  blanks: 62656
+  files: 2309
+---
+
+---
