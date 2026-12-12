@@ -14,11 +14,11 @@ x install curl
 
 ## Code insight
 
-Total: **284,291** lines of code across **1247** files in the top 5 languages.
+Total: **284,351** lines of code across **1247** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 202,752 | 44,182 | 29,817 | 838 |
+| C | 202,812 | 44,186 | 29,817 | 838 |
 | Perl | 19,572 | 4,879 | 2,767 | 73 |
 | CHeader | 16,325 | 11,582 | 3,769 | 258 |
 | Python | 13,713 | 2,114 | 1,623 | 56 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 43,878 · **Forks**: 7,590 · **Open issues**: 5,826 · **Contributors**: 1,332
+- **Stars**: 43,807 · **Forks**: 7,583 · **Open issues**: 5,827 · **Contributors**: 1,332
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 222 · **Open PRs**: 75 · **Closed issues**: 5796 · **Open issues**: 30 · **Commits**: 40786
+- **Releases**: 100 · **Merged PRs**: 222 · **Open PRs**: 74 · **Closed issues**: 5798 · **Open issues**: 29 · **Commits**: 40793
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 0 | 54 | 90 | 18 | 325 |
-| last60d | 2026-10-12 | 2 | 4 | 65 | 195 | 26 | 662 |
-| 90d | 2026-09-12 | 2 | 10 | 70 | 233 | 26 | 993 |
-| last180d | 2026-06-14 | 4 | 14 | 74 | 315 | 30 | 1705 |
-| 360d | 2025-12-16 | 7 | 21 | 75 | 506 | 30 | 3352 |
-| last720d | 2024-12-21 | 15 | 35 | 75 | 981 | 30 | 6906 |
+| 30d | 2026-11-12 | 1 | 0 | 53 | 90 | 17 | 330 |
+| last60d | 2026-10-13 | 2 | 4 | 64 | 197 | 25 | 667 |
+| 90d | 2026-09-13 | 2 | 10 | 69 | 234 | 25 | 998 |
+| last180d | 2026-06-15 | 4 | 14 | 73 | 317 | 29 | 1710 |
+| 360d | 2025-12-17 | 7 | 21 | 74 | 508 | 29 | 3357 |
+| last720d | 2024-12-22 | 15 | 35 | 74 | 982 | 29 | 6901 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for curl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:04:29Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:18:08Z._
