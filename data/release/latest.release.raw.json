@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3501023,
       "digest": "sha256:ceb3210eb2fb7b7fe7f461fb128da4eb7e71214717d7418ecfd01149041e7822",
-      "download_count": 132,
+      "download_count": 173,
       "created_at": "2026-12-09T07:00:12Z",
       "updated_at": "2026-12-09T07:00:13Z",
       "browser_download_url": "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.bz2"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 488,
       "digest": "sha256:8f6d8ff670c92bf57bf73845b46858cde74b5d9a74c0e984280161d3c05dedab",
-      "download_count": 34,
+      "download_count": 39,
       "created_at": "2026-12-09T07:00:16Z",
       "updated_at": "2026-12-09T07:00:16Z",
       "browser_download_url": "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.bz2.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4534211,
       "digest": "sha256:879678355aba249bff88332d297dae28c606dbd435720faa52d166c2abf15ef4",
-      "download_count": 1016,
+      "download_count": 1160,
       "created_at": "2026-12-09T07:00:13Z",
       "updated_at": "2026-12-09T07:00:14Z",
       "browser_download_url": "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 488,
       "digest": "sha256:4ea7ca97fb13b041ba29feaa635584d4b44827075bb8849dd0bb91cd87f3fac1",
-      "download_count": 32,
+      "download_count": 37,
       "created_at": "2026-12-09T07:00:16Z",
       "updated_at": "2026-12-09T07:00:17Z",
       "browser_download_url": "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.gz.asc"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3043492,
       "digest": "sha256:fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174",
-      "download_count": 3005,
+      "download_count": 4400,
       "created_at": "2026-12-09T07:00:14Z",
       "updated_at": "2026-12-09T07:00:15Z",
       "browser_download_url": "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 488,
       "digest": "sha256:a015edb44530b3ddd28e32aeb4db316bf37e075a0d0cda32e9d3be0849a6b8d9",
-      "download_count": 107,
+      "download_count": 140,
       "created_at": "2026-12-09T07:00:17Z",
       "updated_at": "2026-12-09T07:00:17Z",
       "browser_download_url": "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.xz.asc"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7333870,
       "digest": "sha256:1642995619fee78e8a7eac5e5d1ef518222b176dc801225ffeb10e2b58fcb413",
-      "download_count": 167,
+      "download_count": 194,
       "created_at": "2026-12-09T07:00:15Z",
       "updated_at": "2026-12-09T07:00:16Z",
       "browser_download_url": "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 488,
       "digest": "sha256:b10daac7f14f12808a4129728b0d3366694ac5c5ee8543d764b091e72a1efc15",
-      "download_count": 20,
+      "download_count": 24,
       "created_at": "2026-12-09T07:00:17Z",
       "updated_at": "2026-12-09T07:00:17Z",
       "browser_download_url": "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.zip.asc"
@@ -330,13 +330,13 @@
   "body": "[changelog](https://curl.se/changes.html)\r\n[release blog post](https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/)\r\n\r\n<img width=\"1920\" height=\"1078\" alt=\"curl-8- 24 0-1080\" src=\"https://github.com/user-attachments/assets/cda26df1-8ab3-4c3a-b155-ac039647f4b5\" />\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/curl/curl/releases/474793978/reactions",
-    "total_count": 39,
+    "total_count": 40,
     "+1": 16,
     "-1": 0,
     "laugh": 0,
     "hooray": 5,
     "confused": 0,
-    "heart": 11,
+    "heart": 12,
     "rocket": 7,
     "eyes": 0
   }
