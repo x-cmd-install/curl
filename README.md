@@ -14,14 +14,14 @@ x install curl
 
 ## Code insight
 
-Total: **284,351** lines of code across **1247** files in the top 5 languages.
+Total: **291,155** lines of code across **1267** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 202,812 | 44,186 | 29,817 | 838 |
-| Perl | 19,572 | 4,879 | 2,767 | 73 |
-| CHeader | 16,325 | 11,582 | 3,769 | 258 |
-| Python | 13,713 | 2,114 | 1,623 | 56 |
+| C | 207,844 | 44,662 | 30,697 | 848 |
+| Perl | 19,640 | 4,881 | 2,771 | 73 |
+| CHeader | 17,707 | 11,951 | 4,000 | 268 |
+| Python | 13,744 | 2,119 | 1,623 | 56 |
 | M4 | 8,174 | 2,503 | 1,077 | 22 |
 
 ## OpenSSF Scorecard
@@ -30,8 +30,8 @@ Overall score: **8.7 / 10**
 
 Lowest-scoring checks:
 
-- **CI-Tests** (-1/10) — no pull request found
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **CI-Tests** (-1/10) — no pull request found
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `curl-8_24_0` (2026-12-09)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-13
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 43,807 · **Forks**: 7,583 · **Open issues**: 5,827 · **Contributors**: 1,332
+- **Stars**: 43,812 · **Forks**: 7,575 · **Open issues**: 5,828 · **Contributors**: 1,335
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 222 · **Open PRs**: 74 · **Closed issues**: 5798 · **Open issues**: 29 · **Commits**: 40793
+- **Releases**: 100 · **Merged PRs**: 222 · **Open PRs**: 69 · **Closed issues**: 5801 · **Open issues**: 27 · **Commits**: 40809
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 0 | 53 | 90 | 17 | 330 |
-| last60d | 2026-10-13 | 2 | 4 | 64 | 197 | 25 | 667 |
-| 90d | 2026-09-13 | 2 | 10 | 69 | 234 | 25 | 998 |
-| last180d | 2026-06-15 | 4 | 14 | 73 | 317 | 29 | 1710 |
-| 360d | 2025-12-17 | 7 | 21 | 74 | 508 | 29 | 3357 |
-| last720d | 2024-12-22 | 15 | 35 | 74 | 982 | 29 | 6901 |
+| 30d | 2026-11-13 | 1 | 0 | 48 | 92 | 15 | 244 |
+| last60d | 2026-10-14 | 2 | 4 | 59 | 200 | 23 | 592 |
+| 90d | 2026-09-14 | 2 | 9 | 63 | 237 | 23 | 957 |
+| last180d | 2026-06-16 | 4 | 14 | 68 | 317 | 27 | 1639 |
+| 360d | 2025-12-18 | 7 | 21 | 69 | 511 | 27 | 3300 |
+| last720d | 2024-12-23 | 15 | 35 | 69 | 982 | 27 | 6910 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for curl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:18:08Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:11:03Z._
