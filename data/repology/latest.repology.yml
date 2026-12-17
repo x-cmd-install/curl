@@ -1,12 +1,45 @@
-- repo: aerynos
+- repo: aix_osp
   srcname: curl
   visiblename: curl
-  version: 8.24.0
-  origversion: null
-  status: newest
-  summary: A utility for fetching files from remote servers
-  licenses:
-    - MIT
+  version: 7.55.0
+  origversion: 7.55.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.57.0
+  origversion: 7.57.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.60.0
+  origversion: 7.60.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.65.2
+  origversion: 7.65.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.69.1
+  origversion: 7.69.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.71.1
+  origversion: 7.71.1-1
+  status: legacy
+  vulnerable: true
 - repo: aixtoolbox
   srcname: curl
   visiblename: curl
@@ -18,20 +51,26 @@
     - curl
   categories:
     - Applications/Internet
-- repo: aix_osp
+- repo: aerynos
   srcname: curl
   visiblename: curl
-  version: 7.37.0
-  origversion: 7.37.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.38.0
-  origversion: 7.38.0-1
-  status: legacy
-  vulnerable: true
+  version: 8.24.0
+  origversion: null
+  status: newest
+  summary: A utility for fetching files from remote servers
+  licenses:
+    - MIT
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: curl-rustls
+  binname: curl-rustls
+  visiblename: curl-rustls
+  version: 8.23.0
+  origversion: 8.23.0-3
+  status: outdated
+  summary: command line tool and library for transferring data with URLs (with rustls)
+  licenses:
+    - curl
 - repo: alpine_3_23
   subrepo: main
   srcname: curl
@@ -245,9 +284,9 @@
   srcname: curl
   binname: curl
   visiblename: curl
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library
   maintainers:
     - achill@achill.org
@@ -258,9 +297,9 @@
   srcname: curl
   binname: curl-dbg
   visiblename: curl-dbg
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library (debug symbols)
   maintainers:
     - achill@achill.org
@@ -271,9 +310,9 @@
   srcname: curl
   binname: curl-dev
   visiblename: curl-dev
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library (development files)
   maintainers:
     - achill@achill.org
@@ -284,9 +323,9 @@
   srcname: curl
   binname: curl-doc
   visiblename: curl-doc
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library (documentation)
   maintainers:
     - achill@achill.org
@@ -297,9 +336,9 @@
   srcname: curl
   binname: curl-fish-completion
   visiblename: curl-fish-completion
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: Fish completions for curl
   maintainers:
     - achill@achill.org
@@ -310,9 +349,9 @@
   srcname: curl
   binname: curl-static
   visiblename: curl-static
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library (static library)
   maintainers:
     - achill@achill.org
@@ -323,9 +362,9 @@
   srcname: curl
   binname: curl-zsh-completion
   visiblename: curl-zsh-completion
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: Zsh completions for curl
   maintainers:
     - achill@achill.org
@@ -336,9 +375,9 @@
   srcname: curl
   binname: libcurl
   visiblename: libcurl
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: The multiprotocol file transfer library
   maintainers:
     - achill@achill.org
@@ -349,9 +388,9 @@
   srcname: curl
   binname: curl
   visiblename: curl
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library
   maintainers:
     - achill@achill.org
@@ -362,9 +401,9 @@
   srcname: curl
   binname: curl-dbg
   visiblename: curl-dbg
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library (debug symbols)
   maintainers:
     - achill@achill.org
@@ -375,9 +414,9 @@
   srcname: curl
   binname: curl-dev
   visiblename: curl-dev
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library (development files)
   maintainers:
     - achill@achill.org
@@ -388,9 +427,9 @@
   srcname: curl
   binname: curl-doc
   visiblename: curl-doc
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library (documentation)
   maintainers:
     - achill@achill.org
@@ -401,9 +440,9 @@
   srcname: curl
   binname: curl-fish-completion
   visiblename: curl-fish-completion
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: Fish completions for curl
   maintainers:
     - achill@achill.org
@@ -414,9 +453,9 @@
   srcname: curl
   binname: curl-static
   visiblename: curl-static
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: URL retrieval utility and library (static library)
   maintainers:
     - achill@achill.org
@@ -427,9 +466,9 @@
   srcname: curl
   binname: curl-zsh-completion
   visiblename: curl-zsh-completion
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: Zsh completions for curl
   maintainers:
     - achill@achill.org
@@ -440,9 +479,9 @@
   srcname: curl
   binname: libcurl
   visiblename: libcurl
-  version: 8.23.0
-  origversion: 8.23.0-r0
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
   summary: The multiprotocol file transfer library
   maintainers:
     - achill@achill.org
@@ -457,9 +496,9 @@
     - libcurl-debuginfo
     - libcurl-devel
   visiblename: curl
-  version: 8.23.0
-  origversion: 8.23.0-alt1
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-alt1
+  status: newest
   summary: Gets a file from a FTP, GOPHER or HTTP server
   maintainers:
     - rider@altlinux.org
@@ -475,6 +514,22 @@
   visiblename: libcurl4-openssl
   version: 8.22.0
   origversion: 8.22.0-alt1
+  status: outdated
+  summary: libcurl library built with openssl
+  maintainers:
+    - lav@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Networking/File transfer
+- repo: altsisyphus
+  srcname: libcurl4-openssl
+  binnames:
+    - libcurl4-openssl
+    - libcurl4-openssl-debuginfo
+  visiblename: libcurl4-openssl
+  version: 8.23.0
+  origversion: 8.23.0-alt1
   status: outdated
   summary: libcurl library built with openssl
   maintainers:
@@ -502,22 +557,6 @@
     - curl
   categories:
     - Networking/File transfer
-- repo: altsisyphus
-  srcname: libcurl4-openssl
-  binnames:
-    - libcurl4-openssl
-    - libcurl4-openssl-debuginfo
-  visiblename: libcurl4-openssl
-  version: 8.23.0
-  origversion: 8.23.0-alt1
-  status: outdated
-  summary: libcurl library built with openssl
-  maintainers:
-    - lav@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Networking/File transfer
 - repo: aosc
   srcname: app-web/curl
   binname: curl
@@ -543,14 +582,14 @@
   categories:
     - utils
 - repo: arch
-  subrepo: multilib
-  srcname: lib32-curl
-  binname: lib32-curl
-  visiblename: lib32-curl
+  subrepo: extra
+  srcname: curl-rustls
+  binname: curl-rustls
+  visiblename: curl-rustls
   version: 8.24.0
   origversion: 8.24.0-1
   status: newest
-  summary: command line tool and library for transferring data with URLs (32-bit)
+  summary: command line tool and library for transferring data with URLs (with rustls)
   licenses:
     - curl
 - repo: arch
@@ -576,25 +615,14 @@
   licenses:
     - curl
 - repo: arch
-  subrepo: core
-  srcname: curl
-  binname: libcurl-compat
-  visiblename: libcurl-compat
+  subrepo: multilib
+  srcname: lib32-curl
+  binname: lib32-curl
+  visiblename: lib32-curl
   version: 8.24.0
   origversion: 8.24.0-1
   status: newest
-  summary: command line tool and library for transferring data with URLs (no versioned symbols)
-  licenses:
-    - curl
-- repo: arch
-  subrepo: core
-  srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 8.24.0
-  origversion: 8.24.0-1
-  status: newest
-  summary: command line tool and library for transferring data with URLs
+  summary: command line tool and library for transferring data with URLs (32-bit)
   licenses:
     - curl
 - repo: arch
@@ -609,14 +637,39 @@
   licenses:
     - curl
 - repo: arch
-  subrepo: extra
-  srcname: curl-rustls
-  binname: curl-rustls
-  visiblename: curl-rustls
+  subrepo: core
+  srcname: curl
+  binname: curl
+  visiblename: curl
   version: 8.24.0
   origversion: 8.24.0-1
   status: newest
-  summary: command line tool and library for transferring data with URLs (with rustls)
+  summary: command line tool and library for transferring data with URLs
+  licenses:
+    - curl
+- repo: cygwin
+  srcname: curl
+  binname: curl
+  visiblename: curl
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
+  summary: Multi-protocol file transfer tool
+  maintainers:
+    - brian.inglis@cygwin
+  licenses:
+    - curl
+  categories:
+    - Net
+- repo: arch
+  subrepo: core
+  srcname: curl
+  binname: libcurl-compat
+  visiblename: libcurl-compat
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
+  summary: command line tool and library for transferring data with URLs (no versioned symbols)
   licenses:
     - curl
 - repo: aur
@@ -703,6 +756,17 @@
     - maksverver@aur
   licenses:
     - MIT
+- repo: manjaro_stable
+  subrepo: multilib
+  srcname: lib32-curl
+  binname: lib32-curl
+  visiblename: lib32-curl
+  version: 8.23.0
+  origversion: 8.23.0-2
+  status: outdated
+  summary: command line tool and library for transferring data with URLs (32-bit)
+  licenses:
+    - curl
 - repo: aur
   srcname: curl-git
   binname: curl-git
@@ -739,13 +803,6 @@
     - chocobo1@aur
   licenses:
     - MIT
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.39.0
-  origversion: 7.39.0-1
-  status: legacy
-  vulnerable: true
 - repo: artix
   subrepo: system
   srcname: curl
@@ -820,28 +877,15 @@
   origversion: null
   status: newest
   summary: Curl is a command-line tool for transferring data specified with URL syntax.
-- repo: chimera
-  subrepo: main
-  srcname: curl
-  binname: curl-libs
-  visiblename: curl-libs
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: curl
+  visiblename: curl
   version: 8.24.0
-  origversion: 8.24.0-r0
+  origversion: null
   status: newest
-  summary: Multiprotocol file transfer library (libraries)
-  licenses:
-    - curl
-- repo: chimera
-  subrepo: main
-  srcname: curl
-  binname: curl-doc
-  visiblename: curl-doc
-  version: 8.24.0
-  origversion: 8.24.0-r0
-  status: newest
-  summary: Command line tool for transferring data with URL syntax (documentation)
-  licenses:
-    - curl
+  maintainers:
+    - volkerdi@slackware.com
 - repo: chimera
   subrepo: main
   srcname: curl
@@ -889,12 +933,34 @@
 - repo: chimera
   subrepo: main
   srcname: curl
+  binname: curl-doc
+  visiblename: curl-doc
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
+  summary: Command line tool for transferring data with URL syntax (documentation)
+  licenses:
+    - curl
+- repo: chimera
+  subrepo: main
+  srcname: curl
   binname: curl-fishcomp
   visiblename: curl-fishcomp
   version: 8.24.0
   origversion: 8.24.0-r0
   status: newest
   summary: Command line tool for transferring data with URL syntax (fish completions)
+  licenses:
+    - curl
+- repo: chimera
+  subrepo: main
+  srcname: curl
+  binname: curl-libs
+  visiblename: curl-libs
+  version: 8.24.0
+  origversion: 8.24.0-r0
+  status: newest
+  summary: Multiprotocol file transfer library (libraries)
   licenses:
     - curl
 - repo: chimera
@@ -976,20 +1042,6 @@
   summary: A tool for transfering files with URL syntax
   maintainers:
     - compat-32-ports@crux.nu
-- repo: cygwin
-  srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 8.24.0
-  origversion: 8.24.0-1
-  status: newest
-  summary: Multi-protocol file transfer tool
-  maintainers:
-    - brian.inglis@cygwin
-  licenses:
-    - curl
-  categories:
-    - Net
 - repo: cygwin
   srcname: curl
   binname: curl-debuginfo
@@ -1276,21 +1328,14 @@
   subrepo: arbor
   srcname: net-misc/curl
   visiblename: net-misc/curl
-  version: 8.23.0
+  version: 8.24.0
   origversion: null
-  status: outdated
+  status: newest
   summary: A Client that groks URLs
   maintainers:
     - fallback-mnt-exherbo@repology
   categories:
     - net-misc
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.40.0
-  origversion: 7.40.0-1
-  status: legacy
-  vulnerable: true
 - repo: fedora_rawhide
   subrepo: development
   srcname: curl
@@ -1319,9 +1364,9 @@
     - mingw32-curl-debuginfo
     - mingw64-curl-debuginfo
   visiblename: mingw-curl
-  version: 8.23.0
-  origversion: 8.23.0-1.fc46
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-1.fc46
+  status: newest
   summary: MinGW Windows port of curl and libcurl
   licenses:
     - MIT
@@ -1412,9 +1457,9 @@
 - repo: haikuports_master
   srcname: net-misc/curl
   visiblename: net-misc/curl
-  version: 8.23.0
+  version: 8.24.0
   origversion: null
-  status: outdated
+  status: newest
   categories:
     - net-misc
 - repo: homebrew
@@ -1438,7 +1483,15 @@
   visiblename: curl
   version: 8.23.0
   origversion: null
-  status: outdated
+  status: legacy
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: curl
+  binname: curl
+  visiblename: curl
+  version: 8.24.0
+  origversion: null
+  status: newest
 - repo: kali_rolling
   subrepo: main
   srcname: curl
@@ -1463,19 +1516,6 @@
     - libs
 - repo: kaos
   subrepo: core
-  srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 8.23.0
-  origversion: 8.23.0-1
-  status: outdated
-  summary: An URL retrival utility and library
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - MIT
-- repo: kaos_build
-  subrepo: build
   srcname: curl
   binname: curl
   visiblename: curl
@@ -1510,15 +1550,17 @@
     - BSD curl ISC test? ( BSD-4 )
   categories:
     - net-misc
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: curl
-  visiblename: curl
+- repo: manjaro_unstable
+  subrepo: multilib
+  srcname: lib32-curl
+  binname: lib32-libcurl-compat
+  visiblename: lib32-libcurl-compat
   version: 8.24.0
-  origversion: null
+  origversion: 8.24.0-1
   status: newest
-  maintainers:
-    - volkerdi@slackware.com
+  summary: command line tool and library for transferring data with URLs (32-bit, no versioned symbols)
+  licenses:
+    - curl
 - repo: liguros_develop
   srcname: net-misc/curl
   visiblename: net-misc/curl
@@ -1705,28 +1747,6 @@
   licenses:
     - curl
 - repo: manjaro_stable
-  subrepo: extra
-  srcname: curl-rustls
-  binname: curl-rustls
-  visiblename: curl-rustls
-  version: 8.23.0
-  origversion: 8.23.0-3
-  status: outdated
-  summary: command line tool and library for transferring data with URLs (with rustls)
-  licenses:
-    - curl
-- repo: manjaro_stable
-  subrepo: multilib
-  srcname: lib32-curl
-  binname: lib32-curl
-  visiblename: lib32-curl
-  version: 8.23.0
-  origversion: 8.23.0-2
-  status: outdated
-  summary: command line tool and library for transferring data with URLs (32-bit)
-  licenses:
-    - curl
-- repo: manjaro_stable
   subrepo: multilib
   srcname: lib32-curl
   binname: lib32-libcurl-compat
@@ -1749,14 +1769,14 @@
   licenses:
     - curl
 - repo: manjaro_testing
-  subrepo: extra
-  srcname: curl-rustls
-  binname: curl-rustls
-  visiblename: curl-rustls
-  version: 8.23.0
-  origversion: 8.23.0-3
-  status: outdated
-  summary: command line tool and library for transferring data with URLs (with rustls)
+  subrepo: multilib
+  srcname: lib32-curl
+  binname: lib32-curl
+  visiblename: lib32-curl
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
+  summary: command line tool and library for transferring data with URLs (32-bit)
   licenses:
     - curl
 - repo: manjaro_testing
@@ -1764,21 +1784,10 @@
   srcname: lib32-curl
   binname: lib32-libcurl-compat
   visiblename: lib32-libcurl-compat
-  version: 8.23.0
-  origversion: 8.23.0-2
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
   summary: command line tool and library for transferring data with URLs (32-bit, no versioned symbols)
-  licenses:
-    - curl
-- repo: manjaro_testing
-  subrepo: multilib
-  srcname: lib32-curl
-  binname: lib32-curl
-  visiblename: lib32-curl
-  version: 8.23.0
-  origversion: 8.23.0-2
-  status: outdated
-  summary: command line tool and library for transferring data with URLs (32-bit)
   licenses:
     - curl
 - repo: manjaro_testing
@@ -1786,9 +1795,9 @@
   srcname: lib32-curl
   binname: lib32-libcurl-gnutls
   visiblename: lib32-libcurl-gnutls
-  version: 8.23.0
-  origversion: 8.23.0-2
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
   summary: command line tool and library for transferring data with URLs (32-bit, no versioned symbols, linked against gnutls)
   licenses:
     - curl
@@ -1797,9 +1806,9 @@
   srcname: curl
   binname: curl
   visiblename: curl
-  version: 8.23.0
-  origversion: 8.23.0-2
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
   summary: command line tool and library for transferring data with URLs
   licenses:
     - curl
@@ -1808,9 +1817,9 @@
   srcname: curl
   binname: libcurl-compat
   visiblename: libcurl-compat
-  version: 8.23.0
-  origversion: 8.23.0-2
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
   summary: command line tool and library for transferring data with URLs (no versioned symbols)
   licenses:
     - curl
@@ -1819,13 +1828,13 @@
   srcname: curl
   binname: libcurl-gnutls
   visiblename: libcurl-gnutls
-  version: 8.23.0
-  origversion: 8.23.0-2
-  status: outdated
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
   summary: command line tool and library for transferring data with URLs (no versioned symbols, linked against gnutls)
   licenses:
     - curl
-- repo: manjaro_unstable
+- repo: manjaro_testing
   subrepo: extra
   srcname: curl-rustls
   binname: curl-rustls
@@ -1834,17 +1843,6 @@
   origversion: 8.24.0-1
   status: newest
   summary: command line tool and library for transferring data with URLs (with rustls)
-  licenses:
-    - curl
-- repo: manjaro_unstable
-  subrepo: multilib
-  srcname: lib32-curl
-  binname: lib32-libcurl-compat
-  visiblename: lib32-libcurl-compat
-  version: 8.24.0
-  origversion: 8.24.0-1
-  status: newest
-  summary: command line tool and library for transferring data with URLs (32-bit, no versioned symbols)
   licenses:
     - curl
 - repo: manjaro_unstable
@@ -1872,12 +1870,12 @@
 - repo: manjaro_unstable
   subrepo: core
   srcname: curl
-  binname: curl
-  visiblename: curl
+  binname: libcurl-compat
+  visiblename: libcurl-compat
   version: 8.24.0
   origversion: 8.24.0-1
   status: newest
-  summary: command line tool and library for transferring data with URLs
+  summary: command line tool and library for transferring data with URLs (no versioned symbols)
   licenses:
     - curl
 - repo: manjaro_unstable
@@ -1894,14 +1892,35 @@
 - repo: manjaro_unstable
   subrepo: core
   srcname: curl
-  binname: libcurl-compat
-  visiblename: libcurl-compat
+  binname: curl
+  visiblename: curl
   version: 8.24.0
   origversion: 8.24.0-1
   status: newest
-  summary: command line tool and library for transferring data with URLs (no versioned symbols)
+  summary: command line tool and library for transferring data with URLs
   licenses:
     - curl
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: curl-rustls
+  binname: curl-rustls
+  visiblename: curl-rustls
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
+  summary: command line tool and library for transferring data with URLs (with rustls)
+  licenses:
+    - curl
+- repo: msys2_clang64
+  srcname: mingw-w64-curl
+  binname: mingw-w64-clang-x86_64-curl-gnutls
+  visiblename: mingw-w64-clang-x86_64-curl-gnutls
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
+  summary: Command line tool and library for transferring data with URLs (mingw-w64)
+  licenses:
+    - spdx:MIT
 - repo: msys2_clang64
   srcname: mingw-w64-curl
   binname: mingw-w64-clang-x86_64-curl
@@ -1922,10 +1941,10 @@
   summary: Command line tool and library for transferring data with URLs (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: msys2_clang64
+- repo: msys2_clangarm64
   srcname: mingw-w64-curl
-  binname: mingw-w64-clang-x86_64-curl-gnutls
-  visiblename: mingw-w64-clang-x86_64-curl-gnutls
+  binname: mingw-w64-clang-aarch64-curl
+  visiblename: mingw-w64-clang-aarch64-curl
   version: 8.24.0
   origversion: 8.24.0-1
   status: newest
@@ -1952,21 +1971,11 @@
   summary: Command line tool and library for transferring data with URLs (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: msys2_clangarm64
-  srcname: mingw-w64-curl
-  binname: mingw-w64-clang-aarch64-curl
-  visiblename: mingw-w64-clang-aarch64-curl
-  version: 8.24.0
-  origversion: 8.24.0-1
-  status: newest
-  summary: Command line tool and library for transferring data with URLs (mingw-w64)
-  licenses:
-    - spdx:MIT
 - repo: msys2_mingw
   subrepo: x86_64
   srcname: mingw-w64-curl
-  binname: mingw-w64-x86_64-curl-winssl
-  visiblename: mingw-w64-x86_64-curl-winssl
+  binname: mingw-w64-x86_64-curl-gnutls
+  visiblename: mingw-w64-x86_64-curl-gnutls
   version: 8.24.0
   origversion: 8.24.0-1
   status: newest
@@ -1987,8 +1996,8 @@
 - repo: msys2_mingw
   subrepo: x86_64
   srcname: mingw-w64-curl
-  binname: mingw-w64-x86_64-curl-gnutls
-  visiblename: mingw-w64-x86_64-curl-gnutls
+  binname: mingw-w64-x86_64-curl-winssl
+  visiblename: mingw-w64-x86_64-curl-winssl
   version: 8.24.0
   origversion: 8.24.0-1
   status: newest
@@ -2006,13 +2015,6 @@
   summary: Command line tool and library for transferring data with URLs (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.41.0
-  origversion: 7.41.0-1
-  status: legacy
-  vulnerable: true
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: curl
@@ -2027,17 +2029,6 @@
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 8.24.0
-  origversion: 8.24.0-2
-  status: newest
-  summary: Multi-protocol file transfer utility
-  licenses:
-    - spdx:MIT
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: curl
   binname: libcurl-devel
   visiblename: libcurl-devel
   version: 8.24.0
@@ -2046,20 +2037,21 @@
   summary: Libcurl headers and libraries
   licenses:
     - spdx:MIT
-- repo: msys2_ucrt64
-  srcname: mingw-w64-curl
-  binname: mingw-w64-ucrt-x86_64-curl-winssl
-  visiblename: mingw-w64-ucrt-x86_64-curl-winssl
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: curl
+  binname: curl
+  visiblename: curl
   version: 8.24.0
-  origversion: 8.24.0-1
+  origversion: 8.24.0-2
   status: newest
-  summary: Command line tool and library for transferring data with URLs (mingw-w64)
+  summary: Multi-protocol file transfer utility
   licenses:
     - spdx:MIT
 - repo: msys2_ucrt64
   srcname: mingw-w64-curl
-  binname: mingw-w64-ucrt-x86_64-curl
-  visiblename: mingw-w64-ucrt-x86_64-curl
+  binname: mingw-w64-ucrt-x86_64-curl-winssl
+  visiblename: mingw-w64-ucrt-x86_64-curl-winssl
   version: 8.24.0
   origversion: 8.24.0-1
   status: newest
@@ -2076,13 +2068,16 @@
   summary: Command line tool and library for transferring data with URLs (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.42.0
-  origversion: 7.42.0-1
-  status: legacy
-  vulnerable: true
+- repo: msys2_ucrt64
+  srcname: mingw-w64-curl
+  binname: mingw-w64-ucrt-x86_64-curl
+  visiblename: mingw-w64-ucrt-x86_64-curl
+  version: 8.24.0
+  origversion: 8.24.0-1
+  status: newest
+  summary: Command line tool and library for transferring data with URLs (mingw-w64)
+  licenses:
+    - spdx:MIT
 - repo: nix_stable_26_05
   srcname: azure-sdk-for-cpp.curl
   visiblename: curl
@@ -2279,13 +2274,6 @@
     - pyrox@pyrox.dev
   licenses:
     - curl
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.43.0
-  origversion: 7.43.0-1
-  status: legacy
-  vulnerable: true
 - repo: nix_unstable
   srcname: curlMinimal
   visiblename: curl
@@ -2316,20 +2304,15 @@
     - pyrox@pyrox.dev
   licenses:
     - curl
-- repo: aix_osp
-  srcname: curl
+- repo: scoop
+  subrepo: main
+  binname: curl
   visiblename: curl
-  version: 7.44.0
-  origversion: 7.44.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.45.0
-  origversion: 7.45.0-1
-  status: legacy
-  vulnerable: true
+  version: 8.24.0_1
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: npackd_stable64
   srcname: se.haxx.curl.CURL64
   binname: se.haxx.curl.CURL64
@@ -2375,13 +2358,6 @@
     - naddy@openbsd.org
   categories:
     - net
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.46.0
-  origversion: 7.46.0-1
-  status: legacy
-  vulnerable: true
 - repo: openindiana
   subrepo: hipster
   srcname: curl
@@ -2496,7 +2472,7 @@
     - wcurl
   visiblename: curl
   version: 8.23.0
-  origversion: 8.23.0-3.1
+  origversion: 8.23.0-3.2
   status: outdated
   summary: A Tool for Transferring Data from URLs
   licenses:
@@ -2636,11 +2612,20 @@
 - repo: ptxdist
   srcname: libcurl
   visiblename: libcurl
+  version: 8.24.0
+  origversion: null
+  status: newest
+  licenses:
+    - curl
+- repo: serenityos
+  srcname: curl
+  visiblename: curl
   version: 8.23.0
   origversion: null
   status: outdated
-  licenses:
-    - curl
+  summary: Command line tool and library for transferring data with URLs.
+  categories:
+    - Network Downloader
 - repo: raspbian_testing
   subrepo: main
   srcname: curl
@@ -2675,24 +2660,60 @@
     - fallback-mnt-ravenports@repology
   categories:
     - ftp
-- repo: scoop
-  subrepo: main
-  binname: curl
-  visiblename: curl
-  version: 8.24.0_1
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
-- repo: serenityos
+- repo: rosa_2019_1
+  subrepo: main/release
   srcname: curl
+  binnames:
+    - curl
+    - curl-libressl
+    - curl-gnutls
+    - libcurl4
+    - libcurl-libressl4
+    - libcurl-gnutls4
+    - libcurl-devel
+    - libcurl-libressl-devel
+    - libcurl-gnutls-devel
+    - curl-examples
+    - curl-debuginfo
+    - curl-debugsource
   visiblename: curl
   version: 8.23.0
-  origversion: null
+  origversion: 1:8.23.0-1
   status: outdated
-  summary: Command line tool and library for transferring data with URLs.
+  summary: Gets a file from a FTP, GOPHER or HTTP server
+  maintainers:
+    - m.novosyolov@rosalinux.ru
+  licenses:
+    - BSD-like
   categories:
-    - Network Downloader
+    - Networking/Other
+- repo: rosa_13
+  subrepo: main/release
+  srcname: curl
+  binnames:
+    - curl
+    - curl-libressl
+    - curl-gnutls
+    - lib64curl4
+    - lib64curl-libressl4
+    - lib64curl-gnutls4
+    - lib64curl-devel
+    - lib64curl-libressl-devel
+    - lib64curl-gnutls-devel
+    - curl-examples
+    - curl-debuginfo
+    - curl-debugsource
+  visiblename: curl
+  version: 8.23.0
+  origversion: 1:8.23.0-1
+  status: outdated
+  summary: Gets a file from a FTP, GOPHER or HTTP server
+  maintainers:
+    - m.novosyolov@rosalinux.ru
+  licenses:
+    - BSD-like
+  categories:
+    - Networking/Other
 - repo: side
   srcname: system/base/curl
   visiblename: curl
@@ -2935,9 +2956,9 @@
   srcname: bin/curl/gnutls/unwrap
   binname: bin/curl/gnutls
   visiblename: bin/curl/gnutls
-  version: 8.23.0
+  version: 8.24.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2946,9 +2967,9 @@
   srcname: bin/curl/mbedtls
   binname: bin/curl/mbedtls
   visiblename: bin/curl/mbedtls
-  version: 8.23.0
+  version: 8.24.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2957,9 +2978,9 @@
   srcname: bin/curl/ngtcp2/unwrap
   binname: bin/curl/ngtcp2
   visiblename: bin/curl/ngtcp2
-  version: 8.23.0
+  version: 8.24.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2968,9 +2989,9 @@
   srcname: bin/curl/openssl
   binname: bin/curl/openssl
   visiblename: bin/curl/openssl
-  version: 8.23.0
+  version: 8.24.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2979,9 +3000,9 @@
   srcname: lib/curl/http1
   binname: lib/curl/http1
   visiblename: lib/curl/http1
-  version: 8.23.0
+  version: 8.24.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2990,9 +3011,9 @@
   srcname: lib/curl/lite
   binname: lib/curl/lite
   visiblename: lib/curl/lite
-  version: 8.23.0
+  version: 8.24.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -3001,20 +3022,13 @@
   srcname: lib/curl/openssl
   binname: lib/curl/openssl
   visiblename: lib/curl/openssl
-  version: 8.23.0
+  version: 8.24.0
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
     - lib
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.47.0
-  origversion: 7.47.0-1
-  status: legacy
-  vulnerable: true
 - repo: stalix_dev
   srcname: bin/curl/gnutls/unwrap
   binname: bin/curl/gnutls
@@ -3155,6 +3169,16 @@
   summary: Easy-to-use client-side URL transfer library
   maintainers:
     - termux@github
+- repo: tincan
+  subrepo: core
+  srcname: curl
+  visiblename: curl
+  version: 8.15.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - avs.origami@gmail.com
+  vulnerable: true
 - repo: ubuntu_27_04
   subrepo: tenacious/main
   srcname: curl
@@ -3223,13 +3247,6 @@
     - ericonr@disroot.org
   licenses:
     - curl
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.47.0
-  origversion: 7.47.0-2
-  status: legacy
-  vulnerable: true
 - repo: vylen
   subrepo: core
   srcname: curl
@@ -3272,6 +3289,34 @@
 - repo: aix_osp
   srcname: curl
   visiblename: curl
+  version: 7.45.0
+  origversion: 7.45.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.46.0
+  origversion: 7.46.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.47.0
+  origversion: 7.47.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.47.0
+  origversion: 7.47.0-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
   version: 7.47.1
   origversion: 7.47.1-1
   status: legacy
@@ -3281,6 +3326,48 @@
   visiblename: curl
   version: 7.48.0
   origversion: 7.48.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.21.1
+  origversion: 7.21.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.44.0
+  origversion: 7.44.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.41.0
+  origversion: 7.41.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.42.0
+  origversion: 7.42.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.54.1
+  origversion: 7.54.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.43.0
+  origversion: 7.43.0-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3328,6 +3415,13 @@
 - repo: aix_osp
   srcname: curl
   visiblename: curl
+  version: 7.54.0
+  origversion: 7.54.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
   version: 7.51.0
   origversion: 7.51.0-1
   status: legacy
@@ -3363,27 +3457,6 @@
 - repo: aix_osp
   srcname: curl
   visiblename: curl
-  version: 7.54.0
-  origversion: 7.54.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.54.1
-  origversion: 7.54.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.55.0
-  origversion: 7.55.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
   version: 7.55.1
   origversion: 7.55.1-1
   status: legacy
@@ -3391,22 +3464,8 @@
 - repo: aix_osp
   srcname: curl
   visiblename: curl
-  version: 7.57.0
-  origversion: 7.57.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
   version: 7.59.0
   origversion: 7.59.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.60.0
-  origversion: 7.60.0-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -3461,13 +3520,6 @@
 - repo: aix_osp
   srcname: curl
   visiblename: curl
-  version: 7.65.2
-  origversion: 7.65.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
   version: 7.65.3
   origversion: 7.65.3-1
   status: legacy
@@ -3503,13 +3555,6 @@
 - repo: aix_osp
   srcname: curl
   visiblename: curl
-  version: 7.69.1
-  origversion: 7.69.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
   version: 7.70.0
   origversion: 7.70.0-1
   status: legacy
@@ -3524,373 +3569,344 @@
 - repo: aix_osp
   srcname: curl
   visiblename: curl
-  version: 7.71.1
-  origversion: 7.71.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
   version: 7.72.0
   origversion: 7.72.0-1
   status: outdated
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.23.1
-  origversion: 7.23.1-2
+  version: 7.76.1
+  origversion: 7.76.1-7.amzn2.0.2
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.24.0
-  origversion: 7.24.0-1
+  version: 7.79.1
+  origversion: 7.79.1-1.amzn2.0.1
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.24.0
-  origversion: 7.24.0-2
+  version: 7.79.1
+  origversion: 7.79.1-2.amzn2.0.1
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.25.0
-  origversion: 7.25.0-1
+  version: 7.79.1
+  origversion: 7.79.1-4.amzn2.0.1
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.26.0
-  origversion: 7.26.0-1
+  version: 7.79.1
+  origversion: 7.79.1-6.amzn2.0.1
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.26.0
-  origversion: 7.26.0-2
+  version: 7.79.1
+  origversion: 7.79.1-7.amzn2.0.1
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.27.0
-  origversion: 7.27.0-1
+  version: 7.88.0
+  origversion: 7.88.0-1.amzn2.0.1
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.28.0
-  origversion: 7.28.0-1
+  version: 7.87.0
+  origversion: 7.87.0-2.amzn2.0.1
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.28.1
-  origversion: 7.28.1-1
+  version: 7.88.1
+  origversion: 7.88.1-1.amzn2.0.1
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.29.0
-  origversion: 7.29.0-1
+  version: 8.0.1
+  origversion: 8.0.1-1.amzn2.0.1
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.30.0
-  origversion: 7.30.0-1
+  version: 8.2.1
+  origversion: 8.2.1-1.amzn2.0.2
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.31.0
-  origversion: 7.31.0-1
+  version: 8.2.1
+  origversion: 8.2.1-1.amzn2.0.3
   status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.32.0
-  origversion: 7.32.0-1
-  status: legacy
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.33.0
-  origversion: 7.33.0-1
-  status: legacy
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.10
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: curl
   visiblename: curl
-  version: 7.34.0
-  origversion: 7.34.0-1
-  status: legacy
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.11
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.35.0
-  origversion: 7.35.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.36.0
-  origversion: 7.36.0-1
-  status: legacy
-  vulnerable: true
-- repo: adelie_current
-  subrepo: system
-  srcname: curl
+- repo: slackwarearm_15_0
+  subrepo: slackware
   binname: curl
   visiblename: curl
-  version: 8.11.0
-  origversion: 8.11.0-r0
-  status: outdated
-  summary: A URL retrival utility and library
+  version: 7.81.0
+  origversion: null
+  status: legacy
   maintainers:
-    - me@zv.io
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.12
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.13
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.14
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.15
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.2
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.4
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.5
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.6
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.7
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.8
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 8.3.0
+  origversion: 8.3.0-1.amzn2.0.9
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-34.el8_10.2
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
   licenses:
     - MIT
-  vulnerable: true
-- repo: adelie_current
-  subrepo: system
-  srcname: curl
-  binname: curl-dbg
-  visiblename: curl-dbg
-  version: 8.11.0
-  origversion: 8.11.0-r0
-  status: outdated
-  summary: A URL retrival utility and library (debug symbols)
-  maintainers:
-    - me@zv.io
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: adelie_current
-  subrepo: system
-  srcname: curl
-  binname: curl-dev
-  visiblename: curl-dev
-  version: 8.11.0
-  origversion: 8.11.0-r0
-  status: outdated
-  summary: A URL retrival utility and library (development files)
-  maintainers:
-    - me@zv.io
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: adelie_current
-  subrepo: system
-  srcname: curl
-  binname: curl-doc
-  visiblename: curl-doc
-  version: 8.11.0
-  origversion: 8.11.0-r0
-  status: outdated
-  summary: A URL retrival utility and library (documentation)
-  maintainers:
-    - me@zv.io
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: adelie_current
-  subrepo: system
-  srcname: curl
-  binname: libcurl
-  visiblename: libcurl
-  version: 8.11.0
-  origversion: 8.11.0-r0
-  status: outdated
-  summary: The multiprotocol file transfer library
-  maintainers:
-    - me@zv.io
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.17.1
-  origversion: 7.17.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.18.0
-  origversion: 7.18.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.18.1
-  origversion: 7.18.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.18.2
-  origversion: 7.18.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.19.0
-  origversion: 7.19.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.19.1
-  origversion: 7.19.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.19.2
-  origversion: 7.19.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.19.3
-  origversion: 7.19.3-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.19.4
-  origversion: 7.19.4-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.19.5
-  origversion: 7.19.5-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.19.6
-  origversion: 7.19.6-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.19.6
-  origversion: 7.19.6-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.19.7
-  origversion: 7.19.7-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.20.0
-  origversion: 7.20.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.20.1
-  origversion: 7.20.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.21.0
-  origversion: 7.21.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.21.1
-  origversion: 7.21.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.21.2
-  origversion: 7.21.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.21.3
-  origversion: 7.21.3-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.21.7
-  origversion: 7.21.7-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.21.7
-  origversion: 7.21.7-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.22.0
-  origversion: 7.22.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.22.0
-  origversion: 7.22.0-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: curl
-  visiblename: curl
-  version: 7.23.1
-  origversion: 7.23.1-1
-  status: legacy
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: almalinux_8
   subrepo: BaseOS
@@ -4012,6 +4028,13 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.17.1
+  origversion: 7.17.1-1
+  status: legacy
+  vulnerable: true
 - repo: almalinux_8
   subrepo: BaseOS
   srcname: curl
@@ -4027,6 +4050,104 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.18.0
+  origversion: 7.18.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.18.1
+  origversion: 7.18.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.18.2
+  origversion: 7.18.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.19.0
+  origversion: 7.19.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.19.1
+  origversion: 7.19.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.19.2
+  origversion: 7.19.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.19.3
+  origversion: 7.19.3-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.19.4
+  origversion: 7.19.4-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.19.5
+  origversion: 7.19.5-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.21.0
+  origversion: 7.21.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.19.6
+  origversion: 7.19.6-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.19.6
+  origversion: 7.19.6-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.19.7
+  origversion: 7.19.7-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.20.0
+  origversion: 7.20.0-1
+  status: legacy
+  vulnerable: true
 - repo: almalinux_8
   subrepo: BaseOS
   srcname: curl
@@ -4041,6 +4162,489 @@
     - MIT
   categories:
     - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-12.101.amzn1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-12.104.amzn1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-12.105.amzn1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.20.1
+  origversion: 7.20.1-1
+  status: legacy
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-12.93.amzn1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.21.2
+  origversion: 7.21.2-1
+  status: legacy
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-12.94.amzn1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.21.3
+  origversion: 7.21.3-1
+  status: legacy
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-12.95.amzn1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.21.7
+  origversion: 7.21.7-1
+  status: legacy
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-12.98.amzn1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.21.7
+  origversion: 7.21.7-2
+  status: legacy
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-12.99.amzn1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.22.0
+  origversion: 7.22.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.22.0
+  origversion: 7.22.0-2
+  status: legacy
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-7.91.amzn1
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.23.1
+  origversion: 7.23.1-1
+  status: legacy
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 7.55.1
+  origversion: 7.55.1-10.amzn2.0.1
+  status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.23.1
+  origversion: 7.23.1-2
+  status: legacy
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 7.55.1
+  origversion: 7.55.1-12.amzn2.0.1
+  status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.24.0
+  origversion: 7.24.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.24.0
+  origversion: 7.24.0-2
+  status: legacy
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 7.55.1
+  origversion: 7.55.1-12.amzn2.0.5
+  status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.25.0
+  origversion: 7.25.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.26.0
+  origversion: 7.26.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.26.0
+  origversion: 7.26.0-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.27.0
+  origversion: 7.27.0-1
+  status: legacy
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 7.55.1
+  origversion: 7.55.1-12.amzn2.0.6
+  status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 7.55.1
+  origversion: 7.55.1-12.amzn2.0.7
+  status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.28.0
+  origversion: 7.28.0-1
+  status: legacy
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 7.55.1
+  origversion: 7.55.1-8.amzn2.0.1
+  status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.28.1
+  origversion: 7.28.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.29.0
+  origversion: 7.29.0-1
+  status: legacy
+  vulnerable: true
+- repo: npackd_stable
+  srcname: se.haxx.curl.CURL
+  binname: se.haxx.curl.CURL
+  visiblename: cURL
+  version: 7.69.1
+  origversion: null
+  status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Communications
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.30.0
+  origversion: 7.30.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.31.0
+  origversion: 7.31.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.32.0
+  origversion: 7.32.0-1
+  status: legacy
+  vulnerable: true
+- repo: adelie_current
+  subrepo: system
+  srcname: curl
+  binname: curl-doc
+  visiblename: curl-doc
+  version: 8.11.0
+  origversion: 8.11.0-r0
+  status: outdated
+  summary: A URL retrival utility and library (documentation)
+  maintainers:
+    - me@zv.io
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.33.0
+  origversion: 7.33.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.34.0
+  origversion: 7.34.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.35.0
+  origversion: 7.35.0-1
+  status: legacy
+  vulnerable: true
+- repo: adelie_current
+  subrepo: system
+  srcname: curl
+  binname: curl
+  visiblename: curl
+  version: 8.11.0
+  origversion: 8.11.0-r0
+  status: outdated
+  summary: A URL retrival utility and library
+  maintainers:
+    - me@zv.io
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.36.0
+  origversion: 7.36.0-1
+  status: legacy
+  vulnerable: true
+- repo: adelie_current
+  subrepo: system
+  srcname: curl
+  binname: curl-dbg
+  visiblename: curl-dbg
+  version: 8.11.0
+  origversion: 8.11.0-r0
+  status: outdated
+  summary: A URL retrival utility and library (debug symbols)
+  maintainers:
+    - me@zv.io
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: adelie_current
+  subrepo: system
+  srcname: curl
+  binname: libcurl
+  visiblename: libcurl
+  version: 8.11.0
+  origversion: 8.11.0-r0
+  status: outdated
+  summary: The multiprotocol file transfer library
+  maintainers:
+    - me@zv.io
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.37.0
+  origversion: 7.37.0-1
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: curl
+  binname: curl
+  visiblename: curl
+  version: 7.34.0
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: adelie_current
+  subrepo: system
+  srcname: curl
+  binname: curl-dev
+  visiblename: curl-dev
+  version: 8.11.0
+  origversion: 8.11.0-r0
+  status: outdated
+  summary: A URL retrival utility and library (development files)
+  maintainers:
+    - me@zv.io
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.38.0
+  origversion: 7.38.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.39.0
+  origversion: 7.39.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: curl
+  visiblename: curl
+  version: 7.40.0
+  origversion: 7.40.0-1
+  status: legacy
   vulnerable: true
 - repo: almalinux_9
   subrepo: BaseOS
@@ -4246,7 +4850,7 @@
   srcname: curl
   visiblename: curl
   version: 7.55.1
-  origversion: 7.55.1-12.amzn2.0.1
+  origversion: 7.55.1-9.amzn2.0.1
   status: legacy
   summary: A utility for getting files from remote servers (FTP, HTTP, and others)
   licenses:
@@ -4327,12 +4931,82 @@
 - repo: alpine_3_20
   subrepo: main
   srcname: curl
+  binname: libcurl
+  visiblename: libcurl
+  version: 8.14.1
+  origversion: 8.14.1-r2
+  status: outdated
+  summary: The multiprotocol file transfer library
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: curl
   binname: curl
   visiblename: curl
   version: 8.14.1
   origversion: 8.14.1-r2
   status: outdated
   summary: URL retrival utility and library
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: curl
+  binname: curl-dbg
+  visiblename: curl-dbg
+  version: 8.14.1
+  origversion: 8.14.1-r2
+  status: outdated
+  summary: URL retrival utility and library (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: curl
+  binname: curl-dev
+  visiblename: curl-dev
+  version: 8.14.1
+  origversion: 8.14.1-r2
+  status: outdated
+  summary: URL retrival utility and library (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: curl
+  binname: curl-doc
+  visiblename: curl-doc
+  version: 8.14.1
+  origversion: 8.14.1-r2
+  status: outdated
+  summary: URL retrival utility and library (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: curl
+  binname: curl-fish-completion
+  visiblename: curl-fish-completion
+  version: 8.14.1
+  origversion: 8.14.1-r2
+  status: outdated
+  summary: Fish completions for curl
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -4350,74 +5024,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-12.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: curl
-  binname: curl-dbg
-  visiblename: curl-dbg
-  version: 8.14.1
-  origversion: 8.14.1-r2
-  status: outdated
-  summary: URL retrival utility and library (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: curl
-  binname: curl-dev
-  visiblename: curl-dev
-  version: 8.14.1
-  origversion: 8.14.1-r2
-  status: outdated
-  summary: URL retrival utility and library (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: curl
-  binname: curl-doc
-  visiblename: curl-doc
-  version: 8.14.1
-  origversion: 8.14.1-r2
-  status: outdated
-  summary: URL retrival utility and library (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: curl
-  binname: curl-fish-completion
-  visiblename: curl-fish-completion
-  version: 8.14.1
-  origversion: 8.14.1-r2
-  status: outdated
-  summary: Fish completions for curl
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - curl
-  vulnerable: true
 - repo: alpine_3_20
   subrepo: main
   srcname: curl
@@ -4441,20 +5047,6 @@
   origversion: 8.14.1-r2
   status: outdated
   summary: Zsh completions for curl
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: curl
-  binname: libcurl
-  visiblename: libcurl
-  version: 8.14.1
-  origversion: 8.14.1-r2
-  status: outdated
-  summary: The multiprotocol file transfer library
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -4513,6 +5105,195 @@
   summary: URL retrival utility and library (documentation)
   maintainers:
     - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: curl
+  binname: curl-fish-completion
+  visiblename: curl-fish-completion
+  version: 8.14.1
+  origversion: 8.14.1-r3
+  status: outdated
+  summary: Fish completions for curl
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: curl
+  binname: curl-static
+  visiblename: curl-static
+  version: 8.14.1
+  origversion: 8.14.1-r3
+  status: outdated
+  summary: URL retrival utility and library (static library)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: curl
+  binname: curl-zsh-completion
+  visiblename: curl-zsh-completion
+  version: 8.14.1
+  origversion: 8.14.1-r3
+  status: outdated
+  summary: Zsh completions for curl
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: curl
+  binname: libcurl
+  visiblename: libcurl
+  version: 8.14.1
+  origversion: 8.14.1-r3
+  status: outdated
+  summary: The multiprotocol file transfer library
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: curl
+  binname: curl
+  visiblename: curl
+  version: 8.14.1
+  origversion: 8.14.1-r4
+  status: outdated
+  summary: URL retrival utility and library
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - curl
+  vulnerable: true
+- repo: amazon_2
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-12.amzn2.0.1
+  status: legacy
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: curl
+  binname: curl-dbg
+  visiblename: curl-dbg
+  version: 8.14.1
+  origversion: 8.14.1-r4
+  status: outdated
+  summary: URL retrival utility and library (debug symbols)
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: curl
+  binname: curl-dev
+  visiblename: curl-dev
+  version: 8.14.1
+  origversion: 8.14.1-r4
+  status: outdated
+  summary: URL retrival utility and library (development files)
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: curl
+  binname: curl-doc
+  visiblename: curl-doc
+  version: 8.14.1
+  origversion: 8.14.1-r4
+  status: outdated
+  summary: URL retrival utility and library (documentation)
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: curl
+  binname: curl-fish-completion
+  visiblename: curl-fish-completion
+  version: 8.14.1
+  origversion: 8.14.1-r4
+  status: outdated
+  summary: Fish completions for curl
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: curl
+  binname: curl-static
+  visiblename: curl-static
+  version: 8.14.1
+  origversion: 8.14.1-r4
+  status: outdated
+  summary: URL retrival utility and library (static library)
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - curl
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: curl
+  binname: curl-zsh-completion
+  visiblename: curl-zsh-completion
+  version: 8.14.1
+  origversion: 8.14.1-r4
+  status: outdated
+  summary: Zsh completions for curl
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - curl
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: curl
+  binname: curl
+  visiblename: curl
+  version: 7.55.0
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: curl
+  binname: libcurl
+  visiblename: libcurl
+  version: 8.14.1
+  origversion: 8.14.1-r4
+  status: outdated
+  summary: The multiprotocol file transfer library
+  maintainers:
+    - fossdd@pwned.life
   licenses:
     - curl
   vulnerable: true
@@ -4528,160 +5309,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: curl
-  binname: curl-fish-completion
-  visiblename: curl-fish-completion
-  version: 8.14.1
-  origversion: 8.14.1-r3
-  status: outdated
-  summary: Fish completions for curl
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: curl
-  binname: curl-static
-  visiblename: curl-static
-  version: 8.14.1
-  origversion: 8.14.1-r3
-  status: outdated
-  summary: URL retrival utility and library (static library)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: curl
-  binname: curl-zsh-completion
-  visiblename: curl-zsh-completion
-  version: 8.14.1
-  origversion: 8.14.1-r3
-  status: outdated
-  summary: Zsh completions for curl
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: curl
-  binname: libcurl
-  visiblename: libcurl
-  version: 8.14.1
-  origversion: 8.14.1-r3
-  status: outdated
-  summary: The multiprotocol file transfer library
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 8.14.1
-  origversion: 8.14.1-r4
-  status: outdated
-  summary: URL retrival utility and library
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: curl
-  binname: curl-dbg
-  visiblename: curl-dbg
-  version: 8.14.1
-  origversion: 8.14.1-r4
-  status: outdated
-  summary: URL retrival utility and library (debug symbols)
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: curl
-  binname: curl-dev
-  visiblename: curl-dev
-  version: 8.14.1
-  origversion: 8.14.1-r4
-  status: outdated
-  summary: URL retrival utility and library (development files)
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: curl
-  binname: curl-doc
-  visiblename: curl-doc
-  version: 8.14.1
-  origversion: 8.14.1-r4
-  status: outdated
-  summary: URL retrival utility and library (documentation)
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: curl
-  binname: curl-fish-completion
-  visiblename: curl-fish-completion
-  version: 8.14.1
-  origversion: 8.14.1-r4
-  status: outdated
-  summary: Fish completions for curl
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: curl
-  binname: curl-static
-  visiblename: curl-static
-  version: 8.14.1
-  origversion: 8.14.1-r4
-  status: outdated
-  summary: URL retrival utility and library (static library)
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - curl
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: curl
-  binname: curl-zsh-completion
-  visiblename: curl-zsh-completion
-  version: 8.14.1
-  origversion: 8.14.1-r4
-  status: outdated
-  summary: Zsh completions for curl
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - curl
-  vulnerable: true
 - repo: amazon_2
   srcname: curl
   visiblename: curl
@@ -4693,20 +5320,6 @@
     - MIT
   categories:
     - Unspecified
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: curl
-  binname: libcurl
-  visiblename: libcurl
-  version: 8.14.1
-  origversion: 8.14.1-r4
-  status: outdated
-  summary: The multiprotocol file transfer library
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - curl
   vulnerable: true
 - repo: amazon_2
   srcname: curl
@@ -4797,507 +5410,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-12.101.amzn1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-12.104.amzn1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-12.105.amzn1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-12.93.amzn1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-12.94.amzn1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-12.95.amzn1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-12.98.amzn1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-12.99.amzn1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-7.91.amzn1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.55.1
-  origversion: 7.55.1-10.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.55.1
-  origversion: 7.55.1-12.amzn2.0.5
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.55.1
-  origversion: 7.55.1-12.amzn2.0.6
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.55.1
-  origversion: 7.55.1-12.amzn2.0.7
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.55.1
-  origversion: 7.55.1-8.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.55.1
-  origversion: 7.55.1-9.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.76.1
-  origversion: 7.76.1-7.amzn2.0.2
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.79.1
-  origversion: 7.79.1-1.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.79.1
-  origversion: 7.79.1-2.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.79.1
-  origversion: 7.79.1-4.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.79.1
-  origversion: 7.79.1-6.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.79.1
-  origversion: 7.79.1-7.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.87.0
-  origversion: 7.87.0-2.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.88.0
-  origversion: 7.88.0-1.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 7.88.1
-  origversion: 7.88.1-1.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.0.1
-  origversion: 8.0.1-1.amzn2.0.1
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.2.1
-  origversion: 8.2.1-1.amzn2.0.2
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.2.1
-  origversion: 8.2.1-1.amzn2.0.3
-  status: legacy
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.1
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.10
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.11
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.12
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.13
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.14
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.15
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.2
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.4
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.5
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.6
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.7
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.8
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: curl
-  visiblename: curl
-  version: 8.3.0
-  origversion: 8.3.0-1.amzn2.0.9
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: apertis_v2023
   subrepo: v2023/target
   srcname: curl
@@ -5379,19 +5491,6 @@
     - samueloph@debian.org
     - sergiodj@debian.org
   vulnerable: true
-- repo: aur
-  srcname: curl-http3
-  binname: curl-http3
-  visiblename: curl-http3
-  version: 8.6.0
-  origversion: 8.6.0-1
-  status: outdated
-  summary: An URL retrieval utility and library - compiled with HTTP/3 support - binary is called curl3
-  maintainers:
-    - netalidev@aur
-  licenses:
-    - MIT
-  vulnerable: true
 - repo: apertis_v2027
   subrepo: v2027dev1/target
   srcname: curl
@@ -5451,6 +5550,19 @@
   licenses:
     - MIT
   vulnerable: true
+- repo: aur
+  srcname: curl-http3
+  binname: curl-http3
+  visiblename: curl-http3
+  version: 8.6.0
+  origversion: 8.6.0-1
+  status: outdated
+  summary: An URL retrieval utility and library - compiled with HTTP/3 support - binary is called curl3
+  maintainers:
+    - netalidev@aur
+  licenses:
+    - MIT
+  vulnerable: true
 - repo: carbs
   subrepo: core
   srcname: curl
@@ -5503,6 +5615,24 @@
   categories:
     - Applications/Internet
   vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: curl
+  binname: curl
+  visiblename: curl
+  version: 7.73.0
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: curl
+  binname: curl
+  visiblename: curl
+  version: 7.55.0
+  origversion: null
+  status: legacy
+  vulnerable: true
 - repo: centos_8
   subrepo: BaseOS
   srcname: curl
@@ -5528,6 +5658,19 @@
   summary: A utility for getting files from remote servers (FTP, HTTP, and others)
   maintainers:
     - bugs@centos.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-25.el8_7.2
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
   licenses:
     - MIT
   categories:
@@ -5843,6 +5986,15 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: curl
+  binname: curl
+  visiblename: curl
+  version: 7.73.0
+  origversion: null
+  status: legacy
+  vulnerable: true
 - repo: centos_stream_10
   subrepo: BaseOS
   srcname: curl
@@ -5954,7 +6106,7 @@
   srcname: curl
   visiblename: curl
   version: 7.61.1
-  origversion: 7.61.1-25.el8_7.2
+  origversion: 7.61.1-25.el8_7.3
   status: outdated
   summary: A utility for getting files from remote servers (FTP, HTTP, and others)
   licenses:
@@ -6089,27 +6241,6 @@
   categories:
     - libs
   vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: curl
-  binnames:
-    - curl
-    - libcurl
-    - libcurl-devel
-    - curl-minimal
-    - libcurl-minimal
-    - curl-debuginfo
-    - curl-debugsource
-  visiblename: curl
-  version: 7.76.1
-  origversion: 7.76.1-14.el9_0.5
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: debian_12
   subrepo: bookworm-security/main
   srcname: curl
@@ -6155,32 +6286,6 @@
     - sergiodj@debian.org
   categories:
     - misc
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-25.el8_7.3
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-30.el8_8.2
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: debian_12_backports
   subrepo: bookworm-backports/main
@@ -6298,7 +6403,7 @@
   srcname: curl
   visiblename: curl
   version: 7.61.1
-  origversion: 7.61.1-30.el8_8.3
+  origversion: 7.61.1-30.el8_8.2
   status: outdated
   summary: A utility for getting files from remote servers (FTP, HTTP, and others)
   licenses:
@@ -6311,28 +6416,7 @@
   srcname: curl
   visiblename: curl
   version: 7.61.1
-  origversion: 7.61.1-34.el8_10.2
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: curl
-  binnames:
-    - curl
-    - libcurl
-    - libcurl-devel
-    - curl-minimal
-    - libcurl-minimal
-    - curl-debuginfo
-    - curl-debugsource
-  visiblename: curl
-  version: 7.76.1
-  origversion: 7.76.1-19.el9
+  origversion: 7.61.1-30.el8_8.3
   status: outdated
   summary: A utility for getting files from remote servers (FTP, HTTP, and others)
   licenses:
@@ -6667,14 +6751,47 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: slackbuilds
-  srcname: network/curl-quic
-  visiblename: network/curl-quic
-  version: 8.6.0
-  origversion: null
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: curl
+  binnames:
+    - curl
+    - libcurl
+    - libcurl-devel
+    - curl-minimal
+    - libcurl-minimal
+    - curl-debuginfo
+    - curl-debugsource
+  visiblename: curl
+  version: 7.76.1
+  origversion: 7.76.1-14.el9_0.5
   status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
   categories:
-    - network
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: curl
+  binnames:
+    - curl
+    - libcurl
+    - libcurl-devel
+    - curl-minimal
+    - libcurl-minimal
+    - curl-debuginfo
+    - curl-debugsource
+  visiblename: curl
+  version: 7.76.1
+  origversion: 7.76.1-19.el9
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: eurolinux_9
   subrepo: baseos
@@ -6738,18 +6855,6 @@
     - MIT
   categories:
     - Unspecified
-  vulnerable: true
-- repo: npackd_stable
-  srcname: se.haxx.curl.CURL
-  binname: se.haxx.curl.CURL
-  visiblename: cURL
-  version: "7.73"
-  origversion: null
-  status: legacy
-  licenses:
-    - cURL license
-  categories:
-    - Communications
   vulnerable: true
 - repo: eurolinux_9
   subrepo: baseos
@@ -6920,26 +7025,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_40
-  subrepo: updates
-  srcname: curl
-  binnames:
-    - curl
-    - libcurl
-    - libcurl-devel
-    - libcurl-minimal
-    - curl-debuginfo
-    - curl-debugsource
-  visiblename: curl
-  version: 8.6.0
-  origversion: 8.6.0-10.fc40
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_40
   subrepo: release
   srcname: curl
   binnames:
@@ -6977,7 +7062,7 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_41
+- repo: fedora_40
   subrepo: updates
   srcname: curl
   binnames:
@@ -6985,31 +7070,15 @@
     - libcurl
     - libcurl-devel
     - libcurl-minimal
+    - curl-debuginfo
+    - curl-debugsource
   visiblename: curl
-  version: 8.9.1
-  origversion: 8.9.1-4.fc41
+  version: 8.6.0
+  origversion: 8.6.0-10.fc40
   status: outdated
   summary: A utility for getting files from remote servers (FTP, HTTP, and others)
   licenses:
     - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_41
-  subrepo: updates
-  srcname: mingw-curl
-  binnames:
-    - mingw32-curl
-    - mingw32-curl-static
-    - mingw64-curl
-    - mingw64-curl-static
-  visiblename: mingw-curl
-  version: 8.9.1
-  origversion: 8.9.1-2.fc41
-  status: outdated
-  summary: MinGW Windows port of curl and libcurl
-  licenses:
-    - MIT
   categories:
     - Unspecified
   vulnerable: true
@@ -7042,6 +7111,42 @@
   visiblename: mingw-curl
   version: 8.9.1
   origversion: 8.9.1-1.fc41
+  status: outdated
+  summary: MinGW Windows port of curl and libcurl
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
+  subrepo: updates
+  srcname: curl
+  binnames:
+    - curl
+    - libcurl
+    - libcurl-devel
+    - libcurl-minimal
+  visiblename: curl
+  version: 8.9.1
+  origversion: 8.9.1-4.fc41
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
+  subrepo: updates
+  srcname: mingw-curl
+  binnames:
+    - mingw32-curl
+    - mingw32-curl-static
+    - mingw64-curl
+    - mingw64-curl-static
+  visiblename: mingw-curl
+  version: 8.9.1
+  origversion: 8.9.1-2.fc41
   status: outdated
   summary: MinGW Windows port of curl and libcurl
   licenses:
@@ -7104,6 +7209,24 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_43
+  subrepo: updates
+  srcname: curl
+  binnames:
+    - curl
+    - libcurl
+    - libcurl-devel
+    - libcurl-minimal
+  visiblename: curl
+  version: 8.15.0
+  origversion: 8.15.0-12.fc43
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_43
   subrepo: release
   srcname: curl
   binnames:
@@ -7136,24 +7259,6 @@
   summary: MinGW Windows port of curl and libcurl
   licenses:
     - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_43
-  subrepo: updates
-  srcname: curl
-  binnames:
-    - curl
-    - libcurl
-    - libcurl-devel
-    - libcurl-minimal
-  visiblename: curl
-  version: 8.15.0
-  origversion: 8.15.0-12.fc43
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
   categories:
     - Unspecified
   vulnerable: true
@@ -7212,24 +7317,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_45
-  subrepo: updates
-  srcname: curl
-  binnames:
-    - curl
-    - libcurl
-    - libcurl-devel
-    - libcurl-minimal
-  visiblename: curl
-  version: 8.21.0
-  origversion: 8.21.0-13.fc45
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_45
   subrepo: release
   srcname: curl
   binnames:
@@ -7264,6 +7351,24 @@
   summary: MinGW Windows port of curl and libcurl
   licenses:
     - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_45
+  subrepo: updates
+  srcname: curl
+  binnames:
+    - curl
+    - libcurl
+    - libcurl-devel
+    - libcurl-minimal
+  visiblename: curl
+  version: 8.21.0
+  origversion: 8.21.0-13.fc45
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - curl
   categories:
     - Unspecified
   vulnerable: true
@@ -7371,51 +7476,6 @@
   summary: Library for client-side URL transfers.
   licenses:
     - MIT/X Consortium License
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 7.34.0
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 7.55.0
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 7.73.0
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 7.55.0
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: curl
-  binname: curl
-  visiblename: curl
-  version: 7.73.0
-  origversion: null
-  status: legacy
   vulnerable: true
 - repo: ibmi
   srcname: curl
@@ -7679,185 +7739,6 @@
     - curl
   vulnerable: true
 - repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: curl
-  visiblename: curl
-  version: 7.81.0
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: curlFull
-  visiblename: curl
-  version: 8.12.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: curlHTTP3
-  visiblename: curl
-  version: 8.12.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: curlMinimal
-  visiblename: curl
-  version: 8.12.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: curlWithGnuTls
-  visiblename: curl
-  version: 8.12.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: curl
-  visiblename: curl
-  version: 8.14.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: curlFull
-  visiblename: curl
-  version: 8.14.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: curlHTTP3
-  visiblename: curl
-  version: 8.14.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: curlMinimal
-  visiblename: curl
-  version: 8.14.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: curlWithGnuTls
-  visiblename: curl
-  version: 8.14.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: curl
-  visiblename: curl
-  version: 8.20.0
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: curlFull
-  visiblename: curl
-  version: 8.20.0
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: curlMinimal
-  visiblename: curl
-  version: 8.20.0
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: curlWithGnuTls
-  visiblename: curl
-  version: 8.20.0
-  origversion: null
-  status: outdated
-  summary: Command line tool for transferring files with URL syntax
-  maintainers:
-    - jason@oconal.id.au
-    - contact@scrumplex.net
-  licenses:
-    - curl
-  vulnerable: true
-- repo: slackwarearm_15_0
   subrepo: patches
   binname: curl
   visiblename: curl
@@ -7866,6 +7747,199 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: curlFull
+  visiblename: curl
+  version: 8.12.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: curlHTTP3
+  visiblename: curl
+  version: 8.12.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: curlMinimal
+  visiblename: curl
+  version: 8.12.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: curlWithGnuTls
+  visiblename: curl
+  version: 8.12.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: npackd_stable
+  srcname: se.haxx.curl.CURL
+  binname: se.haxx.curl.CURL
+  visiblename: cURL
+  version: "7.69"
+  origversion: null
+  status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Communications
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: curl
+  visiblename: curl
+  version: 8.14.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: curlFull
+  visiblename: curl
+  version: 8.14.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: curlHTTP3
+  visiblename: curl
+  version: 8.14.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: curlMinimal
+  visiblename: curl
+  version: 8.14.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: curlWithGnuTls
+  visiblename: curl
+  version: 8.14.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: curl
+  visiblename: curl
+  version: 8.20.0
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: curlFull
+  visiblename: curl
+  version: 8.20.0
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: curlMinimal
+  visiblename: curl
+  version: 8.20.0
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: curlWithGnuTls
+  visiblename: curl
+  version: 8.20.0
+  origversion: null
+  status: outdated
+  summary: Command line tool for transferring files with URL syntax
+  maintainers:
+    - jason@oconal.id.au
+    - contact@scrumplex.net
+  licenses:
+    - curl
+  vulnerable: true
+- repo: npackd_stable
+  srcname: se.haxx.curl.CURL
+  binname: se.haxx.curl.CURL
+  visiblename: cURL
+  version: "7.75"
+  origversion: null
+  status: legacy
+  licenses:
+    - cURL license
+  categories:
+    - Communications
   vulnerable: true
 - repo: npackd_stable
   srcname: se.haxx.curl.CURL
@@ -8087,30 +8161,6 @@
   srcname: se.haxx.curl.CURL
   binname: se.haxx.curl.CURL
   visiblename: cURL
-  version: "7.69"
-  origversion: null
-  status: legacy
-  licenses:
-    - cURL license
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: se.haxx.curl.CURL
-  binname: se.haxx.curl.CURL
-  visiblename: cURL
-  version: 7.69.1
-  origversion: null
-  status: legacy
-  licenses:
-    - cURL license
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: se.haxx.curl.CURL
-  binname: se.haxx.curl.CURL
-  visiblename: cURL
   version: "7.70"
   origversion: null
   status: legacy
@@ -8155,21 +8205,11 @@
   categories:
     - Communications
   vulnerable: true
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: curl
-  visiblename: curl
-  version: 7.81.0
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
 - repo: npackd_stable
   srcname: se.haxx.curl.CURL
   binname: se.haxx.curl.CURL
   visiblename: cURL
-  version: "7.74"
+  version: "7.73"
   origversion: null
   status: legacy
   licenses:
@@ -8181,7 +8221,7 @@
   srcname: se.haxx.curl.CURL
   binname: se.haxx.curl.CURL
   visiblename: cURL
-  version: "7.75"
+  version: "7.74"
   origversion: null
   status: legacy
   licenses:
@@ -9196,6 +9236,29 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: xrepo
+  srcname: libcurl
+  visiblename: libcurl
+  version: 7.50.3
+  origversion: null
+  status: legacy
+  summary: The multiprotocol file transfer library.
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: curl
+  visiblename: curl
+  version: 8.0.1
+  origversion: 8.0.1-150400.5.56.1
+  status: outdated
+  summary: A Tool for Transferring Data from URLs
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: openeuler_25_03
   srcname: curl
   binnames:
@@ -9442,19 +9505,6 @@
     - Networking/Other
   vulnerable: true
 - repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: curl
-  visiblename: curl
-  version: 7.79.1
-  origversion: 7.79.1-150400.5.18.1
-  status: legacy
-  summary: A Tool for Transferring Data from URLs
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_5
   subrepo: updates/sle
   srcname: curl
   visiblename: curl
@@ -9479,16 +9529,6 @@
     - curl
   categories:
     - Unspecified
-  vulnerable: true
-- repo: xrepo
-  srcname: libcurl
-  visiblename: libcurl
-  version: 7.51.0
-  origversion: null
-  status: legacy
-  summary: The multiprotocol file transfer library.
-  licenses:
-    - MIT
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
@@ -9599,19 +9639,6 @@
   srcname: curl
   visiblename: curl
   version: 8.0.1
-  origversion: 8.0.1-150400.5.56.1
-  status: outdated
-  summary: A Tool for Transferring Data from URLs
-  licenses:
-    - curl
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: curl
-  visiblename: curl
-  version: 8.0.1
   origversion: 8.0.1-150400.5.59.1
   status: outdated
   summary: A Tool for Transferring Data from URLs
@@ -9620,12 +9647,12 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: opensuse_leap_15_6
+- repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: curl
   visiblename: curl
-  version: 8.6.0
-  origversion: 8.6.0-150600.2.2
+  version: 7.79.1
+  origversion: 7.79.1-150400.5.18.1
   status: legacy
   summary: A Tool for Transferring Data from URLs
   licenses:
@@ -9782,6 +9809,19 @@
   visiblename: curl
   version: 8.6.0
   origversion: 8.6.0-150600.4.9.2
+  status: legacy
+  summary: A Tool for Transferring Data from URLs
+  licenses:
+    - curl
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: curl
+  visiblename: curl
+  version: 8.6.0
+  origversion: 8.6.0-150600.2.2
   status: legacy
   summary: A Tool for Transferring Data from URLs
   licenses:
@@ -9960,6 +10000,19 @@
   categories:
     - www
   vulnerable: true
+- repo: ubi_8
+  subrepo: baseos
+  srcname: curl
+  visiblename: curl
+  version: 7.61.1
+  origversion: 7.61.1-34.el8_10.21
+  status: outdated
+  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: curl
@@ -9980,16 +10033,6 @@
     - ghedo@debian.org
   categories:
     - web
-  vulnerable: true
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: curl
-  visiblename: curl
-  version: 8.17.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
   vulnerable: true
 - repo: pureos_landing
   subrepo: landing/main
@@ -10265,62 +10308,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: rosa_2019_1
-  subrepo: main/release
-  srcname: curl
-  binnames:
-    - curl
-    - curl-libressl
-    - curl-gnutls
-    - libcurl4
-    - libcurl-libressl4
-    - libcurl-gnutls4
-    - libcurl-devel
-    - libcurl-libressl-devel
-    - libcurl-gnutls-devel
-    - curl-examples
-    - curl-debuginfo
-    - curl-debugsource
-  visiblename: curl
-  version: 8.7.1
-  origversion: 1:8.7.1-9
-  status: outdated
-  summary: Gets a file from a FTP, GOPHER or HTTP server
-  maintainers:
-    - a.proklov@rosa.ru
-  licenses:
-    - BSD-like
-  categories:
-    - Networking/Other
-  vulnerable: true
-- repo: rosa_13
-  subrepo: main/release
-  srcname: curl
-  binnames:
-    - curl
-    - curl-libressl
-    - curl-gnutls
-    - lib64curl4
-    - lib64curl-libressl4
-    - lib64curl-gnutls4
-    - lib64curl-devel
-    - lib64curl-libressl-devel
-    - lib64curl-gnutls-devel
-    - curl-examples
-    - curl-debuginfo
-    - curl-debugsource
-  visiblename: curl
-  version: 8.11.1
-  origversion: 1:8.11.1-10
-  status: outdated
-  summary: Gets a file from a FTP, GOPHER or HTTP server
-  maintainers:
-    - m.novosyolov@rosalinux.ru
-  licenses:
-    - BSD-like
-  categories:
-    - Networking/Other
-  vulnerable: true
 - repo: sagemath_stable
   srcname: curl
   binname: curl
@@ -10336,6 +10323,15 @@
   version: 8.16.0
   origversion: null
   status: outdated
+  vulnerable: true
+- repo: slackbuilds
+  srcname: network/curl-quic
+  visiblename: network/curl-quic
+  version: 8.6.0
+  origversion: null
+  status: outdated
+  categories:
+    - network
   vulnerable: true
 - repo: slackware_15_0
   subrepo: slackware
@@ -10357,28 +10353,25 @@
   maintainers:
     - volkerdi@slackware.com
   vulnerable: true
-- repo: tincan
-  subrepo: core
-  srcname: curl
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: curl
   visiblename: curl
-  version: 8.15.0
+  version: 7.81.0
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: curl
+  visiblename: curl
+  version: 8.17.0
   origversion: null
   status: outdated
   maintainers:
-    - avs.origami@gmail.com
-  vulnerable: true
-- repo: ubi_8
-  subrepo: baseos
-  srcname: curl
-  visiblename: curl
-  version: 7.61.1
-  origversion: 7.61.1-34.el8_10.21
-  status: outdated
-  summary: A utility for getting files from remote servers (FTP, HTTP, and others)
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
+    - volkerdi@slackware.com
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty/main
@@ -10431,29 +10424,6 @@
     - web
   vulnerable: true
 - repo: ubuntu_16_04
-  subrepo: xenial-updates/main
-  srcname: curl
-  binnames:
-    - curl
-    - libcurl3
-    - libcurl3-gnutls
-    - libcurl3-nss
-    - libcurl4-openssl-dev
-    - libcurl4-gnutls-dev
-    - libcurl4-nss-dev
-    - libcurl3-dbg
-    - libcurl4-doc
-  visiblename: curl
-  version: 7.47.0
-  origversion: 7.47.0-1ubuntu2.19
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - ijackson@chiark.greenend.org.uk
-  categories:
-    - web
-  vulnerable: true
-- repo: ubuntu_16_04
   subrepo: xenial/main
   srcname: curl
   binnames:
@@ -10469,6 +10439,29 @@
   visiblename: curl
   version: 7.47.0
   origversion: 7.47.0-1ubuntu2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - ijackson@chiark.greenend.org.uk
+  categories:
+    - web
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial-updates/main
+  srcname: curl
+  binnames:
+    - curl
+    - libcurl3
+    - libcurl3-gnutls
+    - libcurl3-nss
+    - libcurl4-openssl-dev
+    - libcurl4-gnutls-dev
+    - libcurl4-nss-dev
+    - libcurl3-dbg
+    - libcurl4-doc
+  visiblename: curl
+  version: 7.47.0
+  origversion: 7.47.0-1ubuntu2.19
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -10536,37 +10529,6 @@
   categories:
     - web
   vulnerable: true
-- repo: xrepo
-  srcname: libcurl
-  visiblename: libcurl
-  version: 7.52.1
-  origversion: null
-  status: legacy
-  summary: The multiprotocol file transfer library.
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: curl
-  binnames:
-    - curl
-    - libcurl4
-    - libcurl3-gnutls
-    - libcurl3-nss
-    - libcurl4-openssl-dev
-    - libcurl4-gnutls-dev
-    - libcurl4-nss-dev
-    - libcurl4-doc
-  visiblename: curl
-  version: 7.68.0
-  origversion: 7.68.0-1ubuntu2.25
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - web
-  vulnerable: true
 - repo: ubuntu_20_04
   subrepo: focal/main
   srcname: curl
@@ -10588,8 +10550,8 @@
   categories:
     - web
   vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy/main
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
   srcname: curl
   binnames:
     - curl
@@ -10601,13 +10563,11 @@
     - libcurl4-nss-dev
     - libcurl4-doc
   visiblename: curl
-  version: 7.81.0
-  origversion: 7.81.0-1
+  version: 7.68.0
+  origversion: 7.68.0-1ubuntu2.25
   status: outdated
   maintainers:
-    - ghedo@debian.org
-    - samueloph@debian.org
-    - sergiodj@debian.org
+    - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - web
   vulnerable: true
@@ -10634,23 +10594,24 @@
   categories:
     - web
   vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble-updates/main
+- repo: ubuntu_22_04
+  subrepo: jammy/main
   srcname: curl
   binnames:
     - curl
-    - libcurl4t64
-    - libcurl3t64-gnutls
+    - libcurl4
+    - libcurl3-gnutls
+    - libcurl3-nss
     - libcurl4-openssl-dev
     - libcurl4-gnutls-dev
+    - libcurl4-nss-dev
     - libcurl4-doc
   visiblename: curl
-  version: 8.5.0
-  origversion: 8.5.0-2ubuntu10.16
+  version: 7.81.0
+  origversion: 7.81.0-1
   status: outdated
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - charlesmelara@riseup.net
+    - ghedo@debian.org
     - samueloph@debian.org
     - sergiodj@debian.org
   categories:
@@ -10669,6 +10630,28 @@
   visiblename: curl
   version: 8.5.0
   origversion: 8.5.0-2ubuntu10
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - charlesmelara@riseup.net
+    - samueloph@debian.org
+    - sergiodj@debian.org
+  categories:
+    - web
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble-updates/main
+  srcname: curl
+  binnames:
+    - curl
+    - libcurl4t64
+    - libcurl3t64-gnutls
+    - libcurl4-openssl-dev
+    - libcurl4-gnutls-dev
+    - libcurl4-doc
+  visiblename: curl
+  version: 8.5.0
+  origversion: 8.5.0-2ubuntu10.16
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -10701,28 +10684,6 @@
     - web
   vulnerable: true
 - repo: ubuntu_25_10
-  subrepo: questing-updates/main
-  srcname: curl
-  binnames:
-    - curl
-    - libcurl4t64
-    - libcurl3t64-gnutls
-    - libcurl4-openssl-dev
-    - libcurl4-gnutls-dev
-    - libcurl4-doc
-  visiblename: curl
-  version: 8.14.1
-  origversion: 8.14.1-2ubuntu1.5
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - charlesmelara@riseup.net
-    - samueloph@debian.org
-    - sergiodj@debian.org
-  categories:
-    - web
-  vulnerable: true
-- repo: ubuntu_25_10
   subrepo: questing/main
   srcname: curl
   binnames:
@@ -10744,8 +10705,8 @@
   categories:
     - web
   vulnerable: true
-- repo: ubuntu_26_04
-  subrepo: resolute-updates/main
+- repo: ubuntu_25_10
+  subrepo: questing-updates/main
   srcname: curl
   binnames:
     - curl
@@ -10755,8 +10716,8 @@
     - libcurl4-gnutls-dev
     - libcurl4-doc
   visiblename: curl
-  version: 8.18.0
-  origversion: 8.18.0-1ubuntu2.8
+  version: 8.14.1
+  origversion: 8.14.1-2ubuntu1.5
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -10788,8 +10749,8 @@
   categories:
     - web
   vulnerable: true
-- repo: ubuntu_26_10
-  subrepo: stonking/main
+- repo: ubuntu_26_04
+  subrepo: resolute-updates/main
   srcname: curl
   binnames:
     - curl
@@ -10799,8 +10760,8 @@
     - libcurl4-gnutls-dev
     - libcurl4-doc
   visiblename: curl
-  version: 8.20.0
-  origversion: 8.20.0-2ubuntu11
+  version: 8.18.0
+  origversion: 8.18.0-1ubuntu2.8
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -10823,6 +10784,28 @@
   visiblename: curl
   version: 8.20.0
   origversion: 8.20.0-2ubuntu11.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - charlesmelara@riseup.net
+    - samueloph@debian.org
+    - sergiodj@debian.org
+  categories:
+    - web
+  vulnerable: true
+- repo: ubuntu_26_10
+  subrepo: stonking/main
+  srcname: curl
+  binnames:
+    - curl
+    - libcurl4t64
+    - libcurl3t64-gnutls
+    - libcurl4-openssl-dev
+    - libcurl4-gnutls-dev
+    - libcurl4-doc
+  visiblename: curl
+  version: 8.20.0
+  origversion: 8.20.0-2ubuntu11
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -11035,7 +11018,17 @@
 - repo: xrepo
   srcname: libcurl
   visiblename: libcurl
-  version: 7.50.3
+  version: 7.51.0
+  origversion: null
+  status: legacy
+  summary: The multiprotocol file transfer library.
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: xrepo
+  srcname: libcurl
+  visiblename: libcurl
+  version: 7.52.1
   origversion: null
   status: legacy
   summary: The multiprotocol file transfer library.
