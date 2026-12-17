@@ -14,15 +14,15 @@ x install curl
 
 ## Code insight
 
-Total: **294,526** lines of code across **1272** files in the top 5 languages.
+Total: **294,540** lines of code across **1273** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 210,791 | 44,903 | 30,982 | 854 |
+| C | 210,862 | 44,920 | 30,994 | 855 |
 | Perl | 20,317 | 4,971 | 2,858 | 75 |
-| CHeader | 17,711 | 11,949 | 4,000 | 268 |
-| Python | 13,433 | 1,996 | 1,510 | 53 |
-| M4 | 8,174 | 2,503 | 1,077 | 22 |
+| CHeader | 17,710 | 11,949 | 3,999 | 268 |
+| Python | 13,437 | 1,997 | 1,510 | 53 |
+| M4 | 8,125 | 2,503 | 1,077 | 22 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `curl-8_24_0` (2026-12-09)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 43,834 · **Forks**: 7,586 · **Open issues**: 5,845 · **Contributors**: 1,341
+- **Stars**: 43,841 · **Forks**: 7,581 · **Open issues**: 5,845 · **Contributors**: 1,341
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 222 · **Open PRs**: 74 · **Closed issues**: 5815 · **Open issues**: 30 · **Commits**: 40855
+- **Releases**: 100 · **Merged PRs**: 222 · **Open PRs**: 69 · **Closed issues**: 5818 · **Open issues**: 27 · **Commits**: 40871
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 0 | 53 | 95 | 18 | 289 |
-| last60d | 2026-10-17 | 1 | 4 | 62 | 206 | 26 | 638 |
-| 90d | 2026-09-17 | 2 | 8 | 68 | 245 | 26 | 1003 |
-| last180d | 2026-06-19 | 4 | 14 | 73 | 326 | 30 | 1685 |
-| 360d | 2025-12-21 | 7 | 21 | 74 | 521 | 30 | 3346 |
-| last720d | 2024-12-26 | 15 | 35 | 74 | 995 | 30 | 6935 |
+| 30d | 2026-11-17 | 1 | 0 | 48 | 93 | 15 | 305 |
+| last60d | 2026-10-18 | 1 | 4 | 56 | 207 | 22 | 654 |
+| 90d | 2026-09-18 | 2 | 8 | 63 | 246 | 23 | 1019 |
+| last180d | 2026-06-20 | 4 | 14 | 68 | 329 | 27 | 1701 |
+| 360d | 2025-12-22 | 7 | 21 | 69 | 524 | 27 | 3362 |
+| last720d | 2024-12-27 | 15 | 35 | 69 | 996 | 27 | 6950 |
 
 ## Release assets
 
@@ -78,6 +78,25 @@ Lowest-scoring checks:
 | [curl-8.24.0.zip](https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.zip) | 7.0 MiB | `other` |
 | [curl-8.24.0.zip.asc](https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.zip.asc) | 488 B | `other` |
 
+## Distribution status
+
+Reported by **884** distros on [repology.org](https://repology.org/project/curl). **151** are ✅ on the latest upstream release, **394** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `8.23.0` | 🪦 legacy |
+| Debian 14 | `8.23.0` | 🪦 legacy |
+| Debian 13 | `8.14.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `8.18.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `8.5.0` | ⚠️ outdated |
+| Arch | `8.24.0` | ✅ latest |
+| Homebrew | `8.24.0` | ✅ latest |
+| Fedora rawhide | `8.24.0` | ✅ latest |
+| Nix unstable | `8.23.0` | ⚠️ outdated |
+| Void | `8.24.0` | ✅ latest |
+| Alpine edge | `8.24.0` | ✅ latest |
+| openSUSE Tumbleweed | `8.23.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for curl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `curl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +106,4 @@ Install metadata for curl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:51:13Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:22:43Z._
