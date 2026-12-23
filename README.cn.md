@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
+A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 
 [![x-cmd/install — curl Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/curl.svg?lang=zh)](https://x-cmd.com/install/curl)
 
@@ -14,13 +14,13 @@ x install curl
 
 ## 代码洞察
 
-合计: **296,211** 行代码（覆盖前 5 种语言、共 **1280** 个文件）。
+合计: **296,598** 行代码（覆盖前 5 种语言、共 **1284** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 212,405 | 45,169 | 31,131 | 862 |
-| Perl | 20,317 | 4,971 | 2,858 | 75 |
-| CHeader | 17,741 | 11,948 | 3,999 | 268 |
+| C | 212,693 | 45,249 | 31,170 | 866 |
+| Perl | 20,351 | 4,972 | 2,858 | 75 |
+| CHeader | 17,789 | 11,964 | 4,009 | 268 |
 | Python | 13,507 | 2,002 | 1,511 | 53 |
 | M4 | 8,125 | 2,503 | 1,077 | 22 |
 
@@ -30,8 +30,8 @@ x install curl
 
 评分最低的几项:
 
-- **CI-Tests** (-1/10) — no pull request found
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **CI-Tests** (-1/10) — no pull request found
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
@@ -43,27 +43,27 @@ x install curl
 ## 发布
 
 - **最新版本**: `curl-8_24_0` (2026-12-09)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 43,884 · **Fork**: 7,587 · **开放 issue**: 5,855 · **贡献者**: 1,352
+- **Star**: 43,893 · **Fork**: 7,591 · **开放 issue**: 5,857 · **贡献者**: 1,353
 
 ## 累计统计
 
-- **发布数**: 100 · **已合并 PR**: 222 · **开放 PR**: 70 · **已关闭 issue**: 5835 · **开放 issue**: 20 · **提交数**: 40934
+- **发布数**: 100 · **已合并 PR**: 222 · **开放 PR**: 60 · **已关闭 issue**: 5840 · **开放 issue**: 17 · **提交数**: 40957
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 0 | 45 | 95 | 9 | 295 |
-| last60d | 2026-10-23 | 1 | 4 | 54 | 217 | 15 | 621 |
-| 90d | 2026-09-23 | 2 | 4 | 64 | 257 | 17 | 999 |
-| last180d | 2026-06-25 | 3 | 14 | 69 | 339 | 20 | 1696 |
-| 360d | 2025-12-27 | 7 | 21 | 70 | 538 | 20 | 3385 |
-| last720d | 2025-01-01 | 15 | 35 | 70 | 1006 | 20 | 6976 |
+| 30d | 2026-11-23 | 1 | 0 | 37 | 95 | 6 | 317 |
+| last60d | 2026-10-24 | 1 | 4 | 45 | 221 | 12 | 644 |
+| 90d | 2026-09-24 | 2 | 4 | 55 | 255 | 14 | 1022 |
+| last180d | 2026-06-26 | 3 | 14 | 59 | 344 | 17 | 1719 |
+| 360d | 2025-12-28 | 7 | 21 | 60 | 542 | 17 | 3408 |
+| last720d | 2025-01-02 | 15 | 35 | 60 | 1011 | 17 | 6985 |
 
 ## Release 资产
 
@@ -87,4 +87,4 @@ curl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:00:57Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:23:35Z._

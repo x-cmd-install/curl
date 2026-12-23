@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
+A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features
 
 [![x-cmd/install — curl Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/curl.svg)](https://x-cmd.com/install/curl)
 
@@ -14,13 +14,13 @@ x install curl
 
 ## Code insight
 
-Total: **296,211** lines of code across **1280** files in the top 5 languages.
+Total: **296,598** lines of code across **1284** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 212,405 | 45,169 | 31,131 | 862 |
-| Perl | 20,317 | 4,971 | 2,858 | 75 |
-| CHeader | 17,741 | 11,948 | 3,999 | 268 |
+| C | 212,693 | 45,249 | 31,170 | 866 |
+| Perl | 20,351 | 4,972 | 2,858 | 75 |
+| CHeader | 17,789 | 11,964 | 4,009 | 268 |
 | Python | 13,507 | 2,002 | 1,511 | 53 |
 | M4 | 8,125 | 2,503 | 1,077 | 22 |
 
@@ -30,8 +30,8 @@ Overall score: **8.7 / 10**
 
 Lowest-scoring checks:
 
-- **CI-Tests** (-1/10) — no pull request found
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **CI-Tests** (-1/10) — no pull request found
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `curl-8_24_0` (2026-12-09)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 43,884 · **Forks**: 7,587 · **Open issues**: 5,855 · **Contributors**: 1,352
+- **Stars**: 43,893 · **Forks**: 7,591 · **Open issues**: 5,857 · **Contributors**: 1,353
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 222 · **Open PRs**: 70 · **Closed issues**: 5835 · **Open issues**: 20 · **Commits**: 40934
+- **Releases**: 100 · **Merged PRs**: 222 · **Open PRs**: 60 · **Closed issues**: 5840 · **Open issues**: 17 · **Commits**: 40957
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 0 | 45 | 95 | 9 | 295 |
-| last60d | 2026-10-23 | 1 | 4 | 54 | 217 | 15 | 621 |
-| 90d | 2026-09-23 | 2 | 4 | 64 | 257 | 17 | 999 |
-| last180d | 2026-06-25 | 3 | 14 | 69 | 339 | 20 | 1696 |
-| 360d | 2025-12-27 | 7 | 21 | 70 | 538 | 20 | 3385 |
-| last720d | 2025-01-01 | 15 | 35 | 70 | 1006 | 20 | 6976 |
+| 30d | 2026-11-23 | 1 | 0 | 37 | 95 | 6 | 317 |
+| last60d | 2026-10-24 | 1 | 4 | 45 | 221 | 12 | 644 |
+| 90d | 2026-09-24 | 2 | 4 | 55 | 255 | 14 | 1022 |
+| last180d | 2026-06-26 | 3 | 14 | 59 | 344 | 17 | 1719 |
+| 360d | 2025-12-28 | 7 | 21 | 60 | 542 | 17 | 3408 |
+| last720d | 2025-01-02 | 15 | 35 | 60 | 1011 | 17 | 6985 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for curl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:00:55Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:23:33Z._
